@@ -1,0 +1,13 @@
+{
+  "version": "6",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1779420943494,
+      "tag": "0000_wooden_maestro",
+      "breakpoints": true
+    }
+  ]
+}
